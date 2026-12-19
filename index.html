@@ -652,5 +652,5 @@ $('brandBtn').onclick=()=>go('home');
 $('foot').textContent=(B.footer||B.brand||'')+(B.brandEn?'\n'+B.brandEn:'');
 (function(){const h=window.__START||(location.hash||'').slice(1);if(/^demo-/.test(h)){$('main').innerHTML=demoHTML(h.slice(5));afterRender(h);return;}const m=h.match(/^(\d+)-1$/);go(m&&SVCS[+m[1]]?h:'home');})();
 </script>
-</body>
+<style>body.fx-reveal .rvl{opacity:1!important;transform:none!important}</style><script>window.addEventListener('load',()=>setTimeout(()=>document.querySelectorAll('.rvl').forEach(e=>e.classList.add('in')),300));</script></body>
 </html>
